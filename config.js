@@ -154,22 +154,94 @@ window.CONFIG = {
   // funcionalidades ativas. Com layout manual, vale o que está abaixo.
   // O editor ?editor=1 permite ARRASTAR e REDIMENSIONAR, depois COPIAR O CÓDIGO.
   // Nenhuma destas posições precisa ser alterada para os botões Glass automáticos.
-  hotspots: {
-    confirm: {left:8,top:62,width:24,height:13.5},
-    map: {left:38,top:62,width:24,height:13.5},
-    gift: {left:68,top:62,width:24,height:13.5},
-    dress: {left:23,top:77,width:24,height:13.5},
-    manual: {left:53,top:77,width:24,height:13.5},
-    album: {left:38,top:80,width:24,height:13.5},
-    info: {left:44,top:91,width:12,height:6.75},
-    pix: {left:23,top:80,width:54,height:7},
-    voltarManual: {left:22,top:88,width:56,height:7},
-    voltarDress: {left:22,top:88,width:56,height:7},
-    voltarPresentes: {left:22,top:88,width:56,height:7},
-    contatoInfo: {left:17,top:78,width:66,height:10},
-    fecharInfo: {left:84,top:3,width:12,height:9},
-    contador: {left:20,top:46,width:60,height:9}
+  // Copie estes dois blocos e substitua os correspondentes no config.js.
+// IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
+hotspots: {
+  "confirm": {
+    "left": 15.61,
+    "top": 51.29,
+    "width": 18.29,
+    "height": 9.76
   },
+  "map": {
+    "left": 40.28,
+    "top": 50.76,
+    "width": 18.86,
+    "height": 10.07
+  },
+  "gift": {
+    "left": 66.1,
+    "top": 50.97,
+    "width": 17.72,
+    "height": 9.75
+  },
+  "dress": {
+    "left": 25.86,
+    "top": 63.4,
+    "width": 19.62,
+    "height": 10.61
+  },
+  "manual": {
+    "left": 53.95,
+    "top": 63.62,
+    "width": 18.86,
+    "height": 10.61
+  },
+  "info": {
+    "left": 42.67,
+    "top": 75.48,
+    "width": 14.28,
+    "height": 8.25
+  },
+  "album": {
+    "left": 38,
+    "top": 80,
+    "width": 24,
+    "height": 13.5
+  },
+  "pix": {
+    "left": 21.48,
+    "top": 75.51,
+    "width": 55.52,
+    "height": 8.07
+  },
+  "voltarManual": {
+    "left": 24.09,
+    "top": 84.25,
+    "width": 51.81,
+    "height": 5.18
+  },
+  "voltarDress": {
+    "left": 17.62,
+    "top": 73.33,
+    "width": 63.99,
+    "height": 6.14
+  },
+  "voltarPresentes": {
+    "left": 21.81,
+    "top": 84.9,
+    "width": 57.33,
+    "height": 4.43
+  },
+  "contatoInfo": {
+    "left": 34.78,
+    "top": 69.67,
+    "width": 59.61,
+    "height": 8.54
+  },
+  "fecharInfo": {
+    "left": 84,
+    "top": 3,
+    "width": 12,
+    "height": 9
+  },
+  "contador": {
+    "left": 20,
+    "top": 46,
+    "width": 60,
+    "height": 9
+  }
+},
 
   // 11. COMO APARECEM BOTÕES DENTRO DAS ARTES (Voltar/Pix/Contato)
   // Se a arte já tiver "Voltar" desenhado, deixe falso.
@@ -186,20 +258,20 @@ window.CONFIG = {
   // "utilitario" = botão simples visível (bom para "Voltar" e "Copiar Pix").
   // Você pode alterar cada valor AQUI ou pelo editor ?editor=1.
   aparenciaBotoes: {
-    confirm: "invisivel",
-    map: "invisivel",
-    gift: "invisivel",
-    dress: "invisivel",
-    manual: "invisivel",
-    album: "invisivel",
-    info: "invisivel",      // Sempre clicável
-    pix: "invisivel",
-    voltarManual: "invisivel",
-    voltarDress: "invisivel",
-    voltarPresentes: "invisivel",
-    contatoInfo: "invisivel",
-    fecharInfo: "invisivel"
-  },
+  "confirm": "invisivel",
+  "map": "invisivel",
+  "gift": "invisivel",
+  "dress": "invisivel",
+  "manual": "invisivel",
+  "album": "invisivel",
+  "info": "invisivel",
+  "pix": "invisivel",
+  "voltarManual": "invisivel",
+  "voltarDress": "invisivel",
+  "voltarPresentes": "invisivel",
+  "contatoInfo": "invisivel",
+  "fecharInfo": "glass"
+},
 
   // 13. TEXTOS
   textos: {

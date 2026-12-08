@@ -24,7 +24,7 @@ window.CONFIG = {
 
   // 2. CONTATOS E LINKS (substituir os exemplos, não reutilizar dados de clientes)
   whatsapp: {
-    numero: "5511947052375", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
+    numero: "5511993833327", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
     mensagem: "Olá! Gostaria de confirmar minha presença no aniversário da Vitória."
   },
   mapa: "https://www.google.com/maps/place/Mans%C3%A3o+%C3%81vila+Garden/@-23.6655736,-46.5148466,21z/data=!4m15!1m8!3m7!1s0x94ce69d64f6dd4c5:0xb497f9d9552071bb!2sAv.+Dom+Pedro+I,+125+-+Vila+Am%C3%A9rica,+Santo+Andr%C3%A9+-+SP,+09110-001!3b1!8m2!3d-23.6655546!4d-46.5146503!16s%2Fg%2F11c4rd0pqk!3m5!1s0x94ce698491b04267:0x6001dbcc3438a1b7!8m2!3d-23.665603!4d-46.5147712!16s%2Fg%2F11vpc62jsw?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D", // URL completa do Google Maps
